@@ -1,0 +1,72 @@
+[
+  {
+    "userId": "USR-00000001",
+    "fullName": "Store Administrator",
+    "email": "admin@shelfwork.example",
+    "phone": "+63 2 8555 0100",
+    "address": "Shelfwork Warehouse, Pasig City",
+    "passwordHash": "scrypt$35d9b5f9662304c9b201e1181a33797d$ea051447ee3f8287a8ea4402df058dff76bd0db8295672b25b53375015f76a9e7a315feb4b682f598182df174a2e560a9c17ff707bfc4a5b91c80f2f44820201",
+    "role": "admin",
+    "status": "active",
+    "tokenVersion": 0,
+    "createdAt": "2026-09-11T06:28:23.057Z",
+    "updatedAt": "2026-09-11T06:28:23.057Z",
+    "lastLoginAt": null
+  },
+  {
+    "userId": "USR-00000002",
+    "fullName": "Andrea Bautista",
+    "email": "andrea@example.com",
+    "phone": "+63 917 123 4501",
+    "address": "Unit 4B, 21 Kalayaan Ave, Diliman, Quezon City",
+    "passwordHash": "scrypt$85feb6b6eee7e464e78a063664cfb918$ae46a17d9de935c413eb099b770d7174a1c38faa0061a68744504dfbf2e08df44f515b22ddf7919e6ad54f6b325fc767ba2461fd4f0bd75a7f7ca3ca8b9f814d",
+    "role": "customer",
+    "status": "active",
+    "tokenVersion": 0,
+    "createdAt": "2026-10-11T06:28:23.057Z",
+    "updatedAt": "2026-10-11T06:28:23.057Z",
+    "lastLoginAt": "2026-11-17T06:28:23.057Z"
+  },
+  {
+    "userId": "USR-00000003",
+    "fullName": "Miguel Santos",
+    "email": "miguel@example.com",
+    "phone": "+63 918 234 5602",
+    "address": "88 Mabini St, Poblacion, Makati City",
+    "passwordHash": "scrypt$85feb6b6eee7e464e78a063664cfb918$ae46a17d9de935c413eb099b770d7174a1c38faa0061a68744504dfbf2e08df44f515b22ddf7919e6ad54f6b325fc767ba2461fd4f0bd75a7f7ca3ca8b9f814d",
+    "role": "customer",
+    "status": "active",
+    "tokenVersion": 0,
+    "createdAt": "2026-10-17T06:28:23.057Z",
+    "updatedAt": "2026-10-17T06:28:23.057Z",
+    "lastLoginAt": "2026-11-18T06:28:23.057Z"
+  },
+  {
+    "userId": "USR-00000004",
+    "fullName": "Carla Reyes",
+    "email": "carla@example.com",
+    "phone": "+63 919 345 6703",
+    "address": "15 Gorordo Ave, Lahug, Cebu City",
+    "passwordHash": "scrypt$85feb6b6eee7e464e78a063664cfb918$ae46a17d9de935c413eb099b770d7174a1c38faa0061a68744504dfbf2e08df44f515b22ddf7919e6ad54f6b325fc767ba2461fd4f0bd75a7f7ca3ca8b9f814d",
+    "role": "customer",
+    "status": "active",
+    "tokenVersion": 0,
+    "createdAt": "2026-10-23T06:28:23.057Z",
+    "updatedAt": "2026-10-23T06:28:23.057Z",
+    "lastLoginAt": "2026-11-19T06:28:23.057Z"
+  },
+  {
+    "userId": "USR-00000005",
+    "fullName": "Paolo Garcia",
+    "email": "paolo@example.com",
+    "phone": "+63 920 456 7804",
+    "address": "7 Session Road, Baguio City",
+    "passwordHash": "scrypt$85feb6b6eee7e464e78a063664cfb918$ae46a17d9de935c413eb099b770d7174a1c38faa0061a68744504dfbf2e08df44f515b22ddf7919e6ad54f6b325fc767ba2461fd4f0bd75a7f7ca3ca8b9f814d",
+    "role": "customer",
+    "status": "disabled",
+    "tokenVersion": 0,
+    "createdAt": "2026-10-29T06:28:23.057Z",
+    "updatedAt": "2026-10-29T06:28:23.057Z",
+    "lastLoginAt": "2026-11-20T04:04:23.057Z"
+  }
+]
